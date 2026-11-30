@@ -1,0 +1,118 @@
+
+# ==========================================
+# Operating Systems
+# ==========================================
+.DS_Store
+.DS_Store?
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ==========================================
+# Editors and IDEs
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+*.orig
+
+# ==========================================
+# Logs and Temporary Files
+# ==========================================
+*.log
+logs/
+*.tmp
+*.temp
+*.bak
+*.old
+
+# ==========================================
+# Environment Variables and Secrets
+# ==========================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials/
+config/secrets.*
+
+# ==========================================
+# Python
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# ==========================================
+# Node.js
+# ==========================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+.npm/
+.pnpm-store/
+
+# ==========================================
+# Build Artifacts
+# ==========================================
+dist/
+build/
+out/
+coverage/
+.next/
+.nuxt/
+.turbo/
+
+# ==========================================
+# Databases and Local Data
+# ==========================================
+*.sqlite
+*.sqlite3
+*.db
+*.dump
+*.bak
+
+# ==========================================
+# Operating System / Tool Artifacts
+# ==========================================
+*.cache
+.cache/
+.parcel-cache/
+.eslintcache
+```
+
+## 3. Commit and push
+
+Once both files are saved, run:
+
+```powershell
+git add README.md .gitignore
+git commit -m "Build professional GitHub profile"
+git push origin main
+```
+
+## 4. What comes next
+
+I recommend building out the rest of your GitHub presence in this order:
+
+1. **Profile presentation:** custom social preview/banner and consistent visual identity.
+2. **Pinned repositories:** select your strongest software, AI/ML, infrastructure, and research projects.
+3. **Project documentation:** make each important repository explain its problem, architecture, technologies, implementation, and results.
+4. **Portfolio integration:** connect your GitHub profile to your personal portfolio.
+
+One important point: your GitHub profile should demonstrate evidence of engineering ability, not just list skills. Strong project READMEs, clean repositories, useful documentation, and working demonstrations will matter more than decorative contribution statistics.
