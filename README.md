@@ -72,23 +72,23 @@ Under supervision, I helped assess infrastructure for vulnerabilities, administe
 ## Technical toolkit
 
 **Software Engineering**<br>
-![Python](assets/badges/python.svg) ![TypeScript](assets/badges/typescript.svg)<br>
+![Python](assets/badges/python.svg) ![JavaScript](assets/badges/javascript.svg) ![TypeScript](assets/badges/typescript.svg) ![HTML5](assets/badges/html5.svg) ![CSS3](assets/badges/css3.svg) ![React](assets/badges/react.svg) ![Node.js](assets/badges/nodejs.svg) ![Express.js](assets/badges/express.svg) ![PHP](assets/badges/php.svg) ![FastAPI](assets/badges/fastapi.svg) ![Vite](assets/badges/vite.svg) ![Playwright](assets/badges/playwright.svg)<br>
 REST APIs and relational database design with MySQL and PostgreSQL. I also work with JavaScript, PHP, React, Node.js, and Express.js.
 
 **AI and Machine Learning**<br>
-![YOLO](assets/badges/yolo.svg) ![OpenCV](assets/badges/opencv.svg)<br>
+![YOLO](assets/badges/yolo.svg) ![TensorFlow](assets/badges/tensorflow.svg) ![OpenCV](assets/badges/opencv.svg) ![ONNX](assets/badges/onnx.svg) ![Roboflow](assets/badges/roboflow.svg) ![XGBoost](assets/badges/xgboost.svg)<br>
 Image annotation, object detection, and classification. My toolkit includes TensorFlow for model development and ONNX for exchanging models between tools.
 
 **Infrastructure and DevOps**<br>
-![Linux](assets/badges/linux.svg) ![Docker](assets/badges/docker.svg)<br>
+![Linux](assets/badges/linux.svg) ![Ubuntu](assets/badges/ubuntu.svg) ![Debian](assets/badges/debian.svg) ![Docker](assets/badges/docker.svg) ![Docker Compose](assets/badges/docker-compose.svg) ![Proxmox](assets/badges/proxmox.svg) ![VMware](assets/badges/vmware.svg) ![Nginx](assets/badges/nginx.svg) ![Traefik](assets/badges/traefik.svg) ![Cloudflare](assets/badges/cloudflare.svg) ![Git](assets/badges/git.svg) ![GitHub](assets/badges/github-tech.svg)<br>
 I use Git for version control, CI/CD pipelines for automated checks, and Docker Compose for deployment. My infrastructure toolkit includes Ubuntu Server, Debian, Proxmox VE, and VMware ESXi, with Nginx and Traefik for reverse proxying and Cloudflare for DNS.
 
 **Cybersecurity and Reliability**<br>
-![Prometheus](assets/badges/prometheus.svg) ![Grafana](assets/badges/grafana.svg)<br>
+![Tenable Nessus](assets/badges/nessus.svg) ![Prometheus](assets/badges/prometheus.svg) ![Grafana](assets/badges/grafana.svg) ![Loki](assets/badges/loki.svg)<br>
 I assess vulnerabilities with Tenable Nessus, harden Linux services, and monitor service health with Prometheus and Grafana. I’m exploring Loki for log aggregation.
 
 **Data and Scientific Computing**<br>
-![R](assets/badges/r.svg) ![MATLAB](assets/badges/matlab.svg)<br>
+![PostgreSQL](assets/badges/postgresql.svg) ![MySQL](assets/badges/mysql.svg) ![R](assets/badges/r.svg) ![MATLAB](assets/badges/matlab.svg) ![Google Earth Engine](assets/badges/google-earth-engine.svg) ![COCO annotation format](assets/badges/coco.svg)<br>
 Statistical analysis, mathematical modelling, and remote sensing, including geospatial analysis with Google Earth Engine.
 
 ## Education and interests
