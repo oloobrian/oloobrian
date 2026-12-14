@@ -46,7 +46,7 @@ Hotspot operators need to see which gateways are enrolled and whether they are a
 
 The prototype explores how to estimate above-ground biomass across Kenya’s Mau Forest Complex. I work on the pipeline that builds monthly Sentinel-2 composites, derives vegetation indices, and estimates biomass with XGBoost. A FastAPI backend serves the estimates to a React map for exploration.
 
-[Public demo source](https://github.com/oloobrian/mau-carbon-watch-demo)
+[Public demo source](https://github.com/oloobrian/mau-carbon-watch)
 
 ### Personal developer portfolio
 
