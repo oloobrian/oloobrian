@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="186" viewBox="0 0 900 186" role="img" aria-labelledby="title">
+  <title id="title">Engineering systems. Advancing intelligence.</title>
+  <rect width="900" height="186" rx="12" fill="#0D1B2A"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#8B949E" opacity=".19">
+      <path d="M525 44H876M525 87H876M525 130H876M560 24V163M632 24V163M704 24V163M776 24V163M848 24V163"/>
+    </g>
+    <path d="M509 149C553 149 568 140 594 128S641 110 670 115 711 138 741 124 778 77 808 74 849 98 882 70V162H509Z" fill="#161B22"/>
+    <g stroke="#2563EB" stroke-width="1.6">
+      <path d="M509 149C553 149 568 140 594 128S641 110 670 115 711 138 741 124 778 77 808 74 849 98 882 70"/>
+      <path d="M509 135C552 135 566 127 594 112S643 90 672 98 711 119 741 106 779 59 808 56 849 80 882 48"/>
+    </g>
+    <path d="M509 121C550 121 565 114 594 96S643 71 674 81 713 101 741 88 779 41 808 38 849 62 882 26" stroke="#58A6FF" stroke-width="2.6"/>
+    <g fill="#0D1B2A" stroke="#58A6FF" stroke-width="2">
+      <circle cx="594" cy="96" r="3.5"/>
+      <circle cx="741" cy="88" r="3.5"/>
+      <circle cx="808" cy="38" r="3.5"/>
+    </g>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700">
+    <text x="32" y="82" fill="#FFFFFF">Engineering systems.</text>
+    <text x="32" y="135" fill="#58A6FF">Advancing intelligence.</text>
+  </g>
+</svg>
