@@ -72,22 +72,23 @@ Under supervision, I helped assess infrastructure for vulnerabilities, administe
 ## Technical toolkit
 
 **Software Engineering**<br>
-![Python and TypeScript](assets/badges/software.svg)<br>
+![Python](assets/badges/python.svg) ![TypeScript](assets/badges/typescript.svg)<br>
 REST APIs and relational database design with MySQL and PostgreSQL. I also work with JavaScript, PHP, React, Node.js, and Express.js.
 
 **AI and Machine Learning**<br>
-![YOLO and OpenCV](assets/badges/ai.svg)<br>
+![YOLO](assets/badges/yolo.svg) ![OpenCV](assets/badges/opencv.svg)<br>
 Image annotation, object detection, and classification. My toolkit includes TensorFlow for model development and ONNX for exchanging models between tools.
 
 **Infrastructure and DevOps**<br>
-![Linux and Docker](assets/badges/infrastructure.svg)<br>
+![Linux](assets/badges/linux.svg) ![Docker](assets/badges/docker.svg)<br>
 I use Git for version control, CI/CD pipelines for automated checks, and Docker Compose for deployment. My infrastructure toolkit includes Ubuntu Server, Debian, Proxmox VE, and VMware ESXi, with Nginx and Traefik for reverse proxying and Cloudflare for DNS.
 
 **Cybersecurity and Reliability**<br>
+![Prometheus](assets/badges/prometheus.svg) ![Grafana](assets/badges/grafana.svg)<br>
 I assess vulnerabilities with Tenable Nessus, harden Linux services, and monitor service health with Prometheus and Grafana. I’m exploring Loki for log aggregation.
 
 **Data and Scientific Computing**<br>
-![R and MATLAB](assets/badges/scientific.svg)<br>
+![R](assets/badges/r.svg) ![MATLAB](assets/badges/matlab.svg)<br>
 Statistical analysis, mathematical modelling, and remote sensing, including geospatial analysis with Google Earth Engine.
 
 ## Education and interests

@@ -1,6 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="68" height="24" viewBox="0 0 68 24" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="72" height="22" viewBox="0 0 72 22" role="img" aria-labelledby="title">
   <title id="title">COCO annotation format</title>
-  <rect x=".5" y=".5" width="67" height="23" rx="5" fill="#161B22" stroke="#8B949E"/>
-  <path d="M9 8v8" stroke="#58A6FF" stroke-width="2.5" stroke-linecap="round"/>
-  <text x="18" y="16.5" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="13">COCO</text>
+  <rect width="72" height="22" rx="2" fill="#079860"/>
+  <!-- COCO Consortium, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), resized. Logo source: https://raw.githubusercontent.com/cocodataset/cocodataset.github.io/master/favicon.ico -->
+  <rect x="4" y="1" width="20" height="20" rx="2" fill="#FFFFFF"/>
+  <image x="6" y="3" width="16" height="16" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAACd0lEQVR42oWTzYvNURjHP8/5vd23eWGGaTIzkWnMhNJgYZiUBRslWY4UycLK3l9BdkqRIsmKkiyw0CgLCzKUxmTQzYy5g7m/l3t+57G4d17SlG+dOp3T+Z5zPs/3kf6tgwrgKiH/lyCJRXK3suJL5liY2E19fACJLUhrRwHV1jkBAfUNXVdfUfg4jyuGiHP4GhjSkW7yjgImsqgIooqGHgSmaZDkgOItJATfFsnbO7H9w0RTL/FRkDRHrAPrEBG06BHOLiKff4En6PZO0m0bKDybwa/WiMfGcB090EjxW19bHb5QufOO4PE0PRpjnfCjVCY4NUR58isahWQj4wSzUyDSMgBwoMWAyoP3dN9/y6WDfzjSV8c64e6HCjdvpEReQrpjlLx3iGD6zT8GviH4uYQ8meHc3iUujNT4EXt4olzeO8+3RsjDLx14e461CDdllomrb5C5mFKccKA3YSExWAexNaTOcGjjb/KoDdexCcltszIrBgBOoeiTGp9q3aPsO3IVFCh6yvfYQ70AjLfOCwSkkWN7K9jhjVx/XWamHtJVcHQXHZNzFe5NBQSDu8mjMjjHcmD8tTlzOaSnd/LmSsLE0xLjm2skFp7PhtT6R3GjRyFLoVBeRbcyUzCZIxvuITo+wPy1OW6170ejCtH4IG5kDGc8xDZat+saAwUt+ri8QdvtSSov6qQnLhJs3QViyDGQJU14aDPiYlrFM4IUQwqfftL2qIrJ95GcPIwrlTFp3AKlaKHUxKUOFxXwGjHGeEhXzxbN+toJvtTQUi+2bwCJl5pAxKzXkOBy/Oo0YjPkzNnzKqlFIx9cA8lSMIbVtlxfGkQghr8X2gHjvA126QAAAABJRU5ErkJggg=="/>
+  <text x="28" y="15.5" fill="#101418" font-family="Verdana, Geneva, sans-serif" font-size="12">COCO</text>
 </svg>

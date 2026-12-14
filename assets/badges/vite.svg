@@ -1,6 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="53" height="24" viewBox="0 0 53 24" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="22" viewBox="0 0 60 22" role="img" aria-labelledby="title">
   <title id="title">Vite</title>
-  <rect x=".5" y=".5" width="52" height="23" rx="5" fill="#161B22" stroke="#8B949E"/>
-  <path d="M9 8v8" stroke="#58A6FF" stroke-width="2.5" stroke-linecap="round"/>
-  <text x="18" y="16.5" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="13">Vite</text>
+  <rect width="60" height="22" rx="2" fill="#9135FF"/>
+  <!-- Simple Icons 16.41.0, vite -->
+  <g transform="translate(6 3) scale(0.666667)" fill="#FFFFFF">
+    <path d="M13.056 23.238a.57.57 0 0 1-1.02-.355v-5.202c0-.63-.512-1.143-1.144-1.143H5.148a.57.57 0 0 1-.464-.903l3.777-5.29c.54-.753 0-1.804-.93-1.804H.57a.574.574 0 0 1-.543-.746.6.6 0 0 1 .08-.157L5.008.78a.57.57 0 0 1 .467-.24h14.589a.57.57 0 0 1 .466.903l-3.778 5.29c-.54.755 0 1.806.93 1.806h5.745c.238 0 .424.138.513.322a.56.56 0 0 1-.063.603z"/>
+  </g>
+  <text x="28" y="15.5" fill="#FFFFFF" font-family="Verdana, Geneva, sans-serif" font-size="12">Vite</text>
 </svg>
