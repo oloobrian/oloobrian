@@ -1,36 +1,57 @@
-![Engineering systems. Advancing intelligence.](assets/profile-banner.svg)
-
 # Brian Ochieng Oloo
 
 **Software Engineer | Machine Learning Engineer | Systems Engineer**
 
-Kenya · Coding alias `oloob` · [GitHub](https://github.com/oloobrian) · [Email](mailto:oloobrian102@gmail.com)
+Kenya · Coding alias `oloob`
 
-I build software for environmental research. My work ranges from tools that help researchers label biodiversity images to the Linux services that run their applications. I’m especially interested in how decisions made during data collection affect what a model can tell us.
+[![LinkedIn](assets/badges/linkedin.svg)](https://www.linkedin.com/in/brian-ochieng-oloo) [![GitHub](assets/badges/github.svg)](https://github.com/oloobrian) [![Email Brian](assets/badges/email.svg)](mailto:oloobrian102@gmail.com)
+
+![Engineering systems. Advancing intelligence.](assets/profile-banner.svg)
+
+I design applications, train computer vision models, and operate the infrastructure they run on. My work spans network services and scientific software. In environmental research, that means building tools researchers can use to annotate images, identify species, and explore satellite observations.
 
 ## Core engineering disciplines
 
-- **Software engineering.** I design database-backed applications and REST APIs around how people collect, review, and retrieve data.
-- **Machine learning.** I prepare image datasets, train and evaluate computer vision models, and integrate inference into applications.
-- **Systems engineering.** I administer Linux servers and virtual machines, deploy containerised services, and use metrics and logs to investigate failures.
+- **Software engineering** · I design REST APIs and relational data models for applications that collect, organise, and retrieve information.
+- **Machine learning** · I turn image collections into labelled datasets, evaluate object detectors, and integrate inference into applications.
+- **Systems engineering** · I run Linux and virtualised services, automate deployments, and use metrics and logs to investigate failures.
 
-## Featured engineering projects
+## Featured projects
 
-### ITCER Dataset Studio · Professional project
+### MiNi
 
-I developed tools for organising image collections, annotating images, and preparing datasets for model training. We use the COCO format to keep each annotation tied to its source image and species category when a dataset moves from review to training.
+*Infrastructure prototype · Private repository*<br>
+**Stack** · TypeScript, PostgreSQL
 
-### ITCER Animalia · Professional project
+Hotspot operators need to see which gateways are enrolled and whether they are available. I built the API workflows that activate hotspots and record gateway enrolment in PostgreSQL. A local simulator reports gateway availability during development.
 
-I prepared and annotated biodiversity images in Roboflow, then trained and evaluated YOLO object detectors in Python to locate insects and other animals in photographs.
+### ITCER Dataset Studio
 
-### Mau Carbon Watch · Research prototype
+*Professional project*<br>
+**Stack** · PHP, JavaScript, COCO annotation format
 
-I work on a prototype for estimating above-ground biomass in Kenya’s Mau Forest Complex. It builds monthly Sentinel-2 composites in Google Earth Engine, derives vegetation indices, and uses an XGBoost model to estimate biomass. A FastAPI backend and React interface make the estimates available for map-based exploration.
+Researchers need image labels to stay attached to the right images and species as a collection moves from review to training. I developed tools for organising images, annotating them, and preparing COCO datasets for model training.
 
-### MiNi · Infrastructure prototype, private repository
+### ITCER Animalia
 
-MiNi explores how an operator can manage internet hotspots. My work on the TypeScript API connects hotspot activation and gateway enrolment to PostgreSQL records. A local simulator reports gateway availability so the workflow can be exercised during development.
+*Professional project*<br>
+**Stack** · Python, YOLO, Roboflow
+
+Animalia helps researchers locate insects and other animals in biodiversity photographs. I prepared and annotated the images in Roboflow, then trained and evaluated YOLO detectors on the labelled data.
+
+### Mau Carbon Watch
+
+*Research prototype*<br>
+**Stack** · Google Earth Engine, XGBoost, FastAPI, React
+
+The prototype explores how to estimate above-ground biomass across Kenya’s Mau Forest Complex. I work on the pipeline that builds monthly Sentinel-2 composites, derives vegetation indices, and estimates biomass with XGBoost. A FastAPI backend serves the estimates to a React map for exploration.
+
+### Personal developer portfolio
+
+*Personal project · Private repository*<br>
+**Stack** · React, TypeScript, Vite, Playwright
+
+I built a site for readers to browse engineering case studies and technical guides. Each route gets readable HTML at build time. The browser tests cover project filtering, internal links, and keyboard navigation on mobile.
 
 ## Professional experience
 
@@ -38,35 +59,43 @@ MiNi explores how an operator can manage internet hotspots. My work on the TypeS
 
 **Software Developer and Systems Engineer** · Full-time since November 2024
 
-My earlier work at ITCER included an IT traineeship. In my full-time role, I design applications and APIs for biodiversity research and support model training, evaluation, and deployment. I also administer and harden Linux services, monitor their health, and automate routine operations. I took on senior-level engineering responsibilities in December 2025.
+I design database-backed applications and APIs for biodiversity research and support model training, evaluation, and deployment. I administer and harden Linux services, monitor their health, and automate routine operations. In December 2025, my role expanded to include senior-level engineering responsibilities.
+
+**Earlier IT traineeship** · Supervised training in information technology at ITCER.
 
 ### Techmax Solutions Ltd
 
 **IT Attaché — Cybersecurity and Infrastructure** · May–July 2023
 
-I assessed infrastructure for vulnerabilities, administered VMware ESXi and Proxmox environments, and helped troubleshoot network and server issues.
+During this supervised attachment, I assessed infrastructure for vulnerabilities, administered VMware ESXi and Proxmox environments, and helped troubleshoot network and server issues.
 
 ## Technical toolkit
 
-- **Application development** · Python, JavaScript, PHP, SQL, C and C++, HTML and CSS, React, Node.js, Express.js, MySQL, PostgreSQL
-- **Computer vision** · YOLO, TensorFlow, OpenCV, ONNX, object detection, image classification, model evaluation and inference
-- **Systems** · Linux, Ubuntu Server, Debian, Proxmox VE, VMware ESXi, networking, DNS, storage
-- **Deployment and observability** · Docker, Docker Compose, Portainer, Nginx, Traefik, Git, GitHub, CI/CD, Prometheus, Grafana, Loki
-- **Security** · Tenable, Nessus, vulnerability assessment, system hardening, network security and monitoring
-- **Scientific computing** · R, MATLAB, statistical analysis, mathematical modelling, Google Earth Engine, remote sensing
+**Software Engineering**<br>
+![Python and TypeScript](assets/badges/software.svg)<br>
+REST APIs and relational database design with MySQL and PostgreSQL. I also work with JavaScript, PHP, React, Node.js, and Express.js.
 
-## Research and education
+**AI and Machine Learning**<br>
+![YOLO and OpenCV](assets/badges/ai.svg)<br>
+Image annotation, object detection, and classification. My toolkit includes TensorFlow for model development and ONNX for exchanging models between tools.
 
-**BSc Mathematics and Computer Science** · Second Class Upper Division
+**Infrastructure and DevOps**<br>
+![Linux and Docker](assets/badges/infrastructure.svg)<br>
+Ubuntu Server, Debian, Proxmox VE, and VMware ESXi for server workloads. I use Docker Compose for deployment, Prometheus and Grafana for monitoring, and Tenable Nessus for vulnerability assessment.
 
-Jomo Kenyatta University of Agriculture and Technology (JKUAT). My professional development has also included training in Tenable Vulnerability Management and Nessus Expert.
+**Data and Scientific Computing**<br>
+![R and MATLAB](assets/badges/scientific.svg)<br>
+Statistical analysis, mathematical modelling, and remote sensing, including geospatial analysis with Google Earth Engine.
 
-My research interests connect applied mathematics, statistical modelling, and AI with biodiversity informatics and environmental monitoring. I’m particularly interested in how cloud cover affects which satellite observations contribute to a monthly biomass estimate.
+## Education and interests
 
-Beyond computing, I follow financial markets and economics, international relations, public policy, and global development. I’m interested in how technology entrepreneurship and institutional innovation shape the use of research.
+**BSc Mathematics and Computer Science** · Second Class Upper Division<br>
+Jomo Kenyatta University of Agriculture and Technology (JKUAT)
 
-## GitHub activity and contact
+**Professional development** · Training in Tenable Vulnerability Management and Nessus Expert.
 
-Browse my [public repositories](https://github.com/oloobrian?tab=repositories) or see how this portfolio has evolved in its [commit history](https://github.com/oloobrian/oloobrian/commits/main/).
+My research interests include applied mathematics, statistical computing, AI, and biodiversity informatics. Beyond engineering, I follow financial markets and economics, international relations, and public policy. I’m also interested in how entrepreneurship and institutional innovation shape global development.
 
-For engineering opportunities or research collaborations, email me at [oloobrian102@gmail.com](mailto:oloobrian102@gmail.com).
+## Contact and public work
+
+For engineering opportunities or research collaborations, reach me at [oloobrian102@gmail.com](mailto:oloobrian102@gmail.com). You can also [browse my public repositories](https://github.com/oloobrian?tab=repositories).
