@@ -8,7 +8,7 @@ Kenya · Coding alias `oloob`
 
 ![Engineering systems. Advancing intelligence.](assets/profile-banner.svg)
 
-I design applications, train computer vision models, and operate the infrastructure they run on. My work spans network services and scientific software. In environmental research, that means building tools researchers can use to annotate images, identify species, and explore satellite observations.
+I design software systems, build intelligent applications with computer vision, and keep the Linux infrastructure behind them reliable. My work ranges from APIs that help network operators manage gateways to research tools for identifying species and estimating forest biomass.
 
 ## Core engineering disciplines
 
@@ -17,13 +17,6 @@ I design applications, train computer vision models, and operate the infrastruct
 - **Systems engineering** · I run Linux and virtualised services, automate deployments, and use metrics and logs to investigate failures.
 
 ## Featured projects
-
-### MiNi
-
-*Infrastructure prototype · Private repository*<br>
-![TypeScript](assets/badges/typescript.svg) ![PostgreSQL](assets/badges/postgresql.svg)
-
-Hotspot operators need to see which gateways are enrolled and whether they are available. I built the API workflows that activate hotspots and record gateway enrolment in PostgreSQL. A local simulator reports gateway availability during development.
 
 ### ITCER Dataset Studio
 
@@ -38,6 +31,13 @@ Researchers need image labels to stay attached to the right images and species a
 ![Python](assets/badges/python.svg) ![YOLO](assets/badges/yolo.svg) ![Roboflow](assets/badges/roboflow.svg)
 
 Animalia helps researchers locate insects and other animals in biodiversity photographs. I prepared and annotated the images in Roboflow, then trained and evaluated YOLO detectors on the labelled data.
+
+### MiNi
+
+*Infrastructure prototype · Private repository*<br>
+![TypeScript](assets/badges/typescript.svg) ![PostgreSQL](assets/badges/postgresql.svg)
+
+Hotspot operators need to see which gateways are enrolled and whether they are available. I built the API workflows that activate hotspots and record gateway enrolment in PostgreSQL. A local simulator reports gateway availability during development.
 
 ### Mau Carbon Watch
 
@@ -67,7 +67,7 @@ I design database-backed applications and APIs for biodiversity research and sup
 
 **IT Attaché — Cybersecurity and Infrastructure** · May–July 2023
 
-During this supervised attachment, I assessed infrastructure for vulnerabilities, administered VMware ESXi and Proxmox environments, and helped troubleshoot network and server issues.
+Under supervision, I helped assess infrastructure for vulnerabilities, administer VMware ESXi and Proxmox environments, and troubleshoot network and server issues.
 
 ## Technical toolkit
 
@@ -81,7 +81,10 @@ Image annotation, object detection, and classification. My toolkit includes Tens
 
 **Infrastructure and DevOps**<br>
 ![Linux and Docker](assets/badges/infrastructure.svg)<br>
-Ubuntu Server, Debian, Proxmox VE, and VMware ESXi for server workloads. I use Docker Compose for deployment, Prometheus and Grafana for monitoring, and Tenable Nessus for vulnerability assessment.
+I use Git for version control, CI/CD pipelines for automated checks, and Docker Compose for deployment. My infrastructure toolkit includes Ubuntu Server, Debian, Proxmox VE, and VMware ESXi, with Nginx and Traefik for reverse proxying and Cloudflare for DNS.
+
+**Cybersecurity and Reliability**<br>
+I assess vulnerabilities with Tenable Nessus, harden Linux services, and monitor service health with Prometheus and Grafana. I’m exploring Loki for log aggregation.
 
 **Data and Scientific Computing**<br>
 ![R and MATLAB](assets/badges/scientific.svg)<br>
