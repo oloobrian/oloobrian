@@ -21,35 +21,35 @@ I design applications, train computer vision models, and operate the infrastruct
 ### MiNi
 
 *Infrastructure prototype · Private repository*<br>
-**Stack** · TypeScript, PostgreSQL
+![TypeScript](assets/badges/typescript.svg) ![PostgreSQL](assets/badges/postgresql.svg)
 
 Hotspot operators need to see which gateways are enrolled and whether they are available. I built the API workflows that activate hotspots and record gateway enrolment in PostgreSQL. A local simulator reports gateway availability during development.
 
 ### ITCER Dataset Studio
 
 *Professional project*<br>
-**Stack** · PHP, JavaScript, COCO annotation format
+![PHP](assets/badges/php.svg) ![JavaScript](assets/badges/javascript.svg) ![COCO annotation format](assets/badges/coco.svg)
 
 Researchers need image labels to stay attached to the right images and species as a collection moves from review to training. I developed tools for organising images, annotating them, and preparing COCO datasets for model training.
 
 ### ITCER Animalia
 
 *Professional project*<br>
-**Stack** · Python, YOLO, Roboflow
+![Python](assets/badges/python.svg) ![YOLO](assets/badges/yolo.svg) ![Roboflow](assets/badges/roboflow.svg)
 
 Animalia helps researchers locate insects and other animals in biodiversity photographs. I prepared and annotated the images in Roboflow, then trained and evaluated YOLO detectors on the labelled data.
 
 ### Mau Carbon Watch
 
 *Research prototype*<br>
-**Stack** · Google Earth Engine, XGBoost, FastAPI, React
+![Google Earth Engine](assets/badges/google-earth-engine.svg) ![XGBoost](assets/badges/xgboost.svg) ![FastAPI](assets/badges/fastapi.svg) ![React](assets/badges/react.svg)
 
 The prototype explores how to estimate above-ground biomass across Kenya’s Mau Forest Complex. I work on the pipeline that builds monthly Sentinel-2 composites, derives vegetation indices, and estimates biomass with XGBoost. A FastAPI backend serves the estimates to a React map for exploration.
 
 ### Personal developer portfolio
 
 *Personal project · Private repository*<br>
-**Stack** · React, TypeScript, Vite, Playwright
+![React](assets/badges/react.svg) ![TypeScript](assets/badges/typescript.svg) ![Vite](assets/badges/vite.svg) ![Playwright](assets/badges/playwright.svg)
 
 I built a site for readers to browse engineering case studies and technical guides. Each route gets readable HTML at build time. The browser tests cover project filtering, internal links, and keyboard navigation on mobile.
 
