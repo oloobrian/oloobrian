@@ -41,12 +41,12 @@ Hotspot operators need to see which gateways are enrolled and whether they are a
 
 ### Mau Carbon Watch
 
-*Research prototype*<br>
-![Google Earth Engine](assets/badges/google-earth-engine.svg) ![XGBoost](assets/badges/xgboost.svg) ![FastAPI](assets/badges/fastapi.svg) ![React](assets/badges/react.svg)
+*Collaborative research software engineering · Technical research assistance*<br>
+![Python](assets/badges/python.svg) ![Google Earth Engine](assets/badges/google-earth-engine.svg) ![XGBoost](assets/badges/xgboost.svg) ![FastAPI](assets/badges/fastapi.svg) ![React](assets/badges/react.svg) ![Docker](assets/badges/docker.svg)
 
-The prototype explores how to estimate above-ground biomass across Kenya’s Mau Forest Complex. I work on the pipeline that builds monthly Sentinel-2 composites, derives vegetation indices, and estimates biomass with XGBoost. A FastAPI backend serves the estimates to a React map for exploration.
+I contributed technical research assistance to Onyango Fred Junior's MSc Applied Statistics research at JKUAT, *Leveraging Machine Learning and Satellite Remote Sensing to Estimate Carbon Sequestration in the Mau Forest Complex*. My work supported Google Earth Engine workflows, geospatial sampling, preparation of field-linked data and satellite feature extraction. I developed the monitoring prototype and integrated a supplied XGBoost model into a FastAPI and React application with Leaflet maps and PDF/Excel reporting.
 
-[Public demo source](https://github.com/oloobrian/mau-carbon-watch)
+[Public research software and synthetic demo](https://github.com/oloobrian/mau-carbon-watch)
 
 ### Personal developer portfolio
 
