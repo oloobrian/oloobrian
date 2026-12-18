@@ -46,7 +46,7 @@ Hotspot operators need to see which gateways are enrolled and whether they are a
 
 I contributed technical research assistance to Onyango Fred Junior's MSc Applied Statistics research at JKUAT, *Leveraging Machine Learning and Satellite Remote Sensing to Estimate Carbon Sequestration in the Mau Forest Complex*. My work supported Google Earth Engine workflows, geospatial sampling, preparation of field-linked data and satellite feature extraction. I developed the monitoring prototype and integrated a supplied XGBoost model into a FastAPI and React application with Leaflet maps and PDF/Excel reporting.
 
-[Public research software and synthetic demo](https://github.com/oloobrian/mau-carbon-watch)
+[Public repository](https://github.com/oloobrian/mau-carbon-watch) · [Live synthetic demonstration](https://oloobrian.github.io/mau-carbon-watch/)
 
 ### Personal developer portfolio
 
@@ -59,15 +59,21 @@ I built a site for readers to browse engineering case studies and technical guid
 
 ### International Training Centre for Environmental Research (ITCER)
 
-**Software Developer and Systems Engineer** · Full-time since November 2024
+**Junior Software Developer & Systems Engineer** · November 2025–Present
 
-I design database-backed applications and APIs for biodiversity research and support model training, evaluation, and deployment. I administer and harden Linux services, monitor their health, and automate routine operations. In December 2025, my role expanded to include senior-level engineering responsibilities.
+I design database-backed applications and APIs for biodiversity research and support model training, evaluation and deployment. I administer and harden Linux services, monitor their health and automate routine operations. My engineering responsibilities expanded to senior-level work in December 2025.
 
-**Earlier IT traineeship** · Supervised training in information technology at ITCER.
+**Information Technology Trainee** · November 2024–October 2025
+
+Supervised training in information technology, supporting IT operations and technical work.
+
+### ERP Africa
+
+**Lead Front-End Developer** · July 2023–November 2023 · Part-time, remote
 
 ### Techmax Solutions Ltd
 
-**IT Attaché — Cybersecurity and Infrastructure** · May–July 2023
+**IT Attaché — Cybersecurity & Infrastructure** · May 2023–July 2023
 
 Under supervision, I helped assess infrastructure for vulnerabilities, administer VMware ESXi and Proxmox environments, and troubleshoot network and server issues.
 
